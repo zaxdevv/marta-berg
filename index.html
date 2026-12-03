@@ -27,24 +27,79 @@
   <header class="top">
     <a class="top__name" href="./">Марта Берг</a>
     <nav class="top__nav" aria-label="Разделы">
-      <a href="#tuman">Серии</a>
+      <a href="#lestnicy">Серии</a>
       <a href="#syomka">Съёмка</a>
       <a href="#kontakty">Связаться</a>
     </nav>
   </header>
 
   <main id="main">
-    <section class="intro" aria-label="О фотографе">
-      <p class="intro__line">Фотограф архитектуры. Петербург.</p>
-      <p class="intro__text">Снимаю дома, лестницы и дворы для архитектурных бюро, реставраторов и журналов. Здесь три серии, которые я снимаю для себя между заказами.</p>
-      <ol class="intro__index">
-        <li><a href="#tuman"><span>I</span> Туман</a></li>
-        <li><a href="#lestnicy"><span>II</span> Лестницы</a></li>
-        <li><a href="#dvory"><span>III</span> Дворы</a></li>
-      </ol>
+    <section class="intro" aria-labelledby="cover-title">
       <figure class="intro__photo">
-        <a class="frame__link" href="#lestnicy" aria-label="К серии «Лестницы»"><picture><source type="image/avif" srcset="img/lestnica-sadovaya-vverh-720.avif 720w, img/lestnica-sadovaya-vverh-1280.avif 1280w, img/lestnica-sadovaya-vverh-2000.avif 2000w" sizes="(min-width: 900px) 46vw, 100vw"><img src="img/lestnica-sadovaya-vverh-1280.webp" srcset="img/lestnica-sadovaya-vverh-720.webp 720w, img/lestnica-sadovaya-vverh-1280.webp 1280w, img/lestnica-sadovaya-vverh-2000.webp 2000w" sizes="(min-width: 900px) 46vw, 100vw" width="1280" height="1707" alt="Взгляд снизу вверх по спирали лестницы к круглому световому окну" fetchpriority="high" decoding="async"></picture></a>
-        <figcaption class="label label--short"><span class="label__no">№ 09</span><span class="label__name">Световой фонарь</span><span class="label__place">из серии «Лестницы»</span></figcaption>
+        <div class="intro__plate"><picture><source type="image/avif" srcset="img/lestnica-sadovaya-vverh-720.avif 720w, img/lestnica-sadovaya-vverh-1280.avif 1280w, img/lestnica-sadovaya-vverh-2000.avif 2000w" sizes="(min-width: 900px) 62vw, 92vw"><img src="img/lestnica-sadovaya-vverh-1280.webp" srcset="img/lestnica-sadovaya-vverh-720.webp 720w, img/lestnica-sadovaya-vverh-1280.webp 1280w, img/lestnica-sadovaya-vverh-2000.webp 2000w" sizes="(min-width: 900px) 62vw, 92vw" width="1280" height="1707" alt="Взгляд снизу вверх по спирали лестницы к круглому световому окну" fetchpriority="high" decoding="async"></picture></div>
+        <figcaption class="intro__caption"><span>№ 09 / Световой фонарь</span><span>Садовая, 3 · <a href="https://commons.wikimedia.org/wiki/File:Ordonnance_Haus_internal_staircase,_Sadovaya_3,_Saint_Petersburg_v.jpg">Alandislands</a>, CC BY-SA 4.0 · ч/б, кадрировано</span></figcaption>
+      </figure>
+      <div class="intro__index">
+        <p class="intro__eyebrow">Архитектурная фотокнига</p>
+        <h1 id="cover-title">Лестницы</h1>
+        <p class="intro__author">Марта Берг · Санкт-Петербург</p>
+        <p class="intro__text">От первого марша до круглого окна над лестницей.</p>
+        <a class="intro__open" href="#lestnicy" data-open-series>Смотреть серию <span aria-hidden="true">↗</span></a>
+        <p class="intro__folio">Серия II <span>5 кадров</span></p>
+      </div>
+    </section>
+
+    <section class="series series--stairs" id="lestnicy" aria-labelledby="lestnicy-title">
+      <header class="series__head">
+        <p class="series__num" aria-hidden="true">II</p>
+        <h2 class="series__title" id="lestnicy-title">Лестницы</h2>
+        <p class="series__text">Сначала — весь марш и свет впереди. Затем — решётка вблизи, узкий пролёт и поворот спирали. Последний кадр — взгляд в световой фонарь Ордонансгауза.</p>
+        <p class="series__count">5 кадров</p>
+      </header>
+      <figure id="stairs-1" class="frame frame--opening">
+        <a class="frame__link" href="img/lestnica-gorohovaya-2-1984.webp" data-full><picture><source type="image/avif" srcset="img/lestnica-gorohovaya-2-720.avif 720w, img/lestnica-gorohovaya-2-1280.avif 1280w, img/lestnica-gorohovaya-2-1984.avif 1984w" sizes="(min-width: 900px) 58vw, 100vw"><img src="img/lestnica-gorohovaya-2-1280.webp" srcset="img/lestnica-gorohovaya-2-720.webp 720w, img/lestnica-gorohovaya-2-1280.webp 1280w, img/lestnica-gorohovaya-2-1984.webp 1984w" sizes="(min-width: 900px) 58vw, 100vw" width="1280" height="1951" alt="Прямой марш лестницы ведёт к окну, пол выложен плиткой" loading="lazy" decoding="async"></picture></a>
+        <figcaption class="label">
+          <span class="label__no">№ 10</span>
+          <span class="label__name">Окно на площадке</span>
+          <span class="label__place">Гороховая, 64</span>
+          <span class="label__credit">Фото: <a href="https://commons.wikimedia.org/wiki/File:Gorokhovaya_street_64_in_Saint-Petersburg,_Russia.jpg">Ninaras</a>, CC BY 4.0</span>
+        </figcaption>
+      </figure>
+      <figure id="stairs-2" class="frame frame--detail">
+        <a class="frame__link" href="img/lestnica-gorohovaya-2000.webp" data-full><picture><source type="image/avif" srcset="img/lestnica-gorohovaya-720.avif 720w, img/lestnica-gorohovaya-1280.avif 1280w, img/lestnica-gorohovaya-2000.avif 2000w" sizes="(min-width: 900px) 44vw, 100vw"><img src="img/lestnica-gorohovaya-1280.webp" srcset="img/lestnica-gorohovaya-720.webp 720w, img/lestnica-gorohovaya-1280.webp 1280w, img/lestnica-gorohovaya-2000.webp 2000w" sizes="(min-width: 900px) 44vw, 100vw" width="1280" height="1761" alt="Марши лестницы с кованой решёткой, на площадке высокое окно" loading="lazy" decoding="async"></picture></a>
+        <figcaption class="label">
+          <span class="label__no">№ 07</span>
+          <span class="label__name">Парадная</span>
+          <span class="label__place">Гороховая, 64</span>
+          <span class="label__credit">Фото: <a href="https://commons.wikimedia.org/wiki/File:Gorohovaya_Street_64_4A7A3585_Saint_Petersburg_(35769615751).jpg">Ninara</a>, CC BY 2.0</span>
+        </figcaption>
+      </figure>
+      <figure id="stairs-3" class="frame frame--passage">
+        <a class="frame__link" href="img/lestnica-chaikovskogo-2000.webp" data-full><picture><source type="image/avif" srcset="img/lestnica-chaikovskogo-720.avif 720w, img/lestnica-chaikovskogo-1280.avif 1280w, img/lestnica-chaikovskogo-2000.avif 2000w" sizes="(min-width: 900px) 44vw, 100vw"><img src="img/lestnica-chaikovskogo-1280.webp" srcset="img/lestnica-chaikovskogo-720.webp 720w, img/lestnica-chaikovskogo-1280.webp 1280w, img/lestnica-chaikovskogo-2000.webp 2000w" sizes="(min-width: 900px) 44vw, 100vw" width="1280" height="1707" alt="Узкий лестничный пролёт, тень от перил ложится на ступени" loading="lazy" decoding="async"></picture></a>
+        <figcaption class="label">
+          <span class="label__no">№ 08</span>
+          <span class="label__name">Пролёт</span>
+          <span class="label__place">Чайковского, 42</span>
+          <span class="label__credit">Фото: <a href="https://commons.wikimedia.org/wiki/File:SPb_Tchaikovsky,_42_-_staircase_in_door_(2024-09-26).jpg">Kaganer</a>, CC BY-SA 4.0</span>
+        </figcaption>
+      </figure>
+      <figure id="stairs-4" class="frame frame--curve">
+        <a class="frame__link" href="img/lestnica-sadovaya-2000.webp" data-full><picture><source type="image/avif" srcset="img/lestnica-sadovaya-720.avif 720w, img/lestnica-sadovaya-1280.avif 1280w, img/lestnica-sadovaya-2000.avif 2000w" sizes="(min-width: 900px) 40vw, 100vw"><img src="img/lestnica-sadovaya-1280.webp" srcset="img/lestnica-sadovaya-720.webp 720w, img/lestnica-sadovaya-1280.webp 1280w, img/lestnica-sadovaya-2000.webp 2000w" sizes="(min-width: 900px) 40vw, 100vw" width="1280" height="1707" alt="Овальная лестница с чугунными перилами, вид сверху в пролёт" loading="lazy" decoding="async"></picture></a>
+        <figcaption class="label">
+          <span class="label__no">№ 06</span>
+          <span class="label__name">Спираль</span>
+          <span class="label__place">Садовая, 3, Ордонансгауз</span>
+          <span class="label__credit">Фото: <a href="https://commons.wikimedia.org/wiki/File:Ordonnance_Haus_internal_staircase,_Sadovaya_3,_Saint_Petersburg_iii.jpg">Alandislands</a>, CC BY-SA 4.0</span>
+        </figcaption>
+      </figure>
+      <figure id="stairs-5" class="frame frame--light">
+        <a class="frame__link" href="img/lestnica-sadovaya-vverh-2000.webp" data-full><picture><source type="image/avif" srcset="img/lestnica-sadovaya-vverh-720.avif 720w, img/lestnica-sadovaya-vverh-1280.avif 1280w, img/lestnica-sadovaya-vverh-2000.avif 2000w" sizes="(min-width: 900px) 58vw, 100vw"><img src="img/lestnica-sadovaya-vverh-1280.webp" srcset="img/lestnica-sadovaya-vverh-720.webp 720w, img/lestnica-sadovaya-vverh-1280.webp 1280w, img/lestnica-sadovaya-vverh-2000.webp 2000w" sizes="(min-width: 900px) 58vw, 100vw" width="1280" height="1707" alt="Взгляд снизу вверх по спирали лестницы к круглому световому окну" loading="lazy" decoding="async"></picture></a>
+        <figcaption class="label">
+          <span class="label__no">№ 09</span>
+          <span class="label__name">Световой фонарь</span>
+          <span class="label__place">Садовая, 3, взгляд вверх</span>
+          <span class="label__credit">Фото: <a href="https://commons.wikimedia.org/wiki/File:Ordonnance_Haus_internal_staircase,_Sadovaya_3,_Saint_Petersburg_v.jpg">Alandislands</a>, CC BY-SA 4.0</span>
+        </figcaption>
       </figure>
     </section>
 
@@ -56,7 +111,7 @@
         <p class="series__count">5 кадров</p>
       </header>
       <figure class="frame frame--wide">
-        <a class="frame__link" href="img/tuman-fonar-2000.webp" data-full><picture><source type="image/avif" srcset="img/tuman-fonar-720.avif 720w, img/tuman-fonar-1280.avif 1280w, img/tuman-fonar-2000.avif 2000w" sizes="(min-width: 1360px) 1240px, calc(100vw - 2 * var(--pad, 20px))"><img src="img/tuman-fonar-1280.webp" srcset="img/tuman-fonar-720.webp 720w, img/tuman-fonar-1280.webp 1280w, img/tuman-fonar-2000.webp 2000w" sizes="(min-width: 1360px) 1240px, calc(100vw - 2 * var(--pad, 20px))" width="1280" height="960" alt="Набережная в густом тумане: фонарный столб на гранитной тумбе, вдали едва виден мост" loading="lazy" decoding="async"></picture></a>
+        <a class="frame__link" href="img/tuman-fonar-2000.webp" data-full><picture><source type="image/avif" srcset="img/tuman-fonar-720.avif 720w, img/tuman-fonar-1280.avif 1280w, img/tuman-fonar-2000.avif 2000w" sizes="(min-width: 1360px) 1240px, 94vw"><img src="img/tuman-fonar-1280.webp" srcset="img/tuman-fonar-720.webp 720w, img/tuman-fonar-1280.webp 1280w, img/tuman-fonar-2000.webp 2000w" sizes="(min-width: 1360px) 1240px, 94vw" width="1280" height="960" alt="Набережная в густом тумане: фонарный столб на гранитной тумбе, вдали едва виден мост" loading="lazy" decoding="async"></picture></a>
         <figcaption class="label">
           <span class="label__no">№ 01</span>
           <span class="label__name">Фонарь</span>
@@ -92,7 +147,7 @@
         </figcaption>
       </figure>
       <figure class="frame frame--wide">
-        <a class="frame__link" href="img/tuman-kolonnada-2000.webp" data-full><picture><source type="image/avif" srcset="img/tuman-kolonnada-720.avif 720w, img/tuman-kolonnada-1280.avif 1280w, img/tuman-kolonnada-2000.avif 2000w" sizes="(min-width: 1360px) 1240px, calc(100vw - 2 * var(--pad, 20px))"><img src="img/tuman-kolonnada-1280.webp" srcset="img/tuman-kolonnada-720.webp 720w, img/tuman-kolonnada-1280.webp 1280w, img/tuman-kolonnada-2000.webp 2000w" sizes="(min-width: 1360px) 1240px, calc(100vw - 2 * var(--pad, 20px))" width="1280" height="960" alt="Колоннада собора и памятник в утреннем тумане, на переднем плане ограда сквера" loading="lazy" decoding="async"></picture></a>
+        <a class="frame__link" href="img/tuman-kolonnada-2000.webp" data-full><picture><source type="image/avif" srcset="img/tuman-kolonnada-720.avif 720w, img/tuman-kolonnada-1280.avif 1280w, img/tuman-kolonnada-2000.avif 2000w" sizes="(min-width: 1360px) 1240px, 94vw"><img src="img/tuman-kolonnada-1280.webp" srcset="img/tuman-kolonnada-720.webp 720w, img/tuman-kolonnada-1280.webp 1280w, img/tuman-kolonnada-2000.webp 2000w" sizes="(min-width: 1360px) 1240px, 94vw" width="1280" height="960" alt="Колоннада собора и памятник в утреннем тумане, на переднем плане ограда сквера" loading="lazy" decoding="async"></picture></a>
         <figcaption class="label">
           <span class="label__no">№ 05</span>
           <span class="label__name">Колоннада</span>
@@ -101,59 +156,7 @@
         </figcaption>
       </figure>
     </section>
-    <section class="series" id="lestnicy" aria-labelledby="lestnicy-title">
-      <header class="series__head">
-        <p class="series__num" aria-hidden="true">II</p>
-        <h2 class="series__title" id="lestnicy-title">Лестницы</h2>
-        <p class="series__text">Парадные снимаю рано утром, пока жильцы не начали ходить. В доходном доме лестница была единственным местом, где архитектор мог позволить себе лишнее: чугун, световой фонарь, плитку в два цвета.</p>
-        <p class="series__count">5 кадров</p>
-      </header>
-      <figure class="frame frame--narrow">
-        <a class="frame__link" href="img/lestnica-sadovaya-2000.webp" data-full><picture><source type="image/avif" srcset="img/lestnica-sadovaya-720.avif 720w, img/lestnica-sadovaya-1280.avif 1280w, img/lestnica-sadovaya-2000.avif 2000w" sizes="(min-width: 900px) 40vw, 100vw"><img src="img/lestnica-sadovaya-1280.webp" srcset="img/lestnica-sadovaya-720.webp 720w, img/lestnica-sadovaya-1280.webp 1280w, img/lestnica-sadovaya-2000.webp 2000w" sizes="(min-width: 900px) 40vw, 100vw" width="1280" height="1707" alt="Овальная лестница с чугунными перилами, вид сверху в пролёт" loading="lazy" decoding="async"></picture></a>
-        <figcaption class="label">
-          <span class="label__no">№ 06</span>
-          <span class="label__name">Спираль</span>
-          <span class="label__place">Садовая, 3, Ордонансгауз</span>
-          <span class="label__credit">Фото: <a href="https://commons.wikimedia.org/wiki/File:Ordonnance_Haus_internal_staircase,_Sadovaya_3,_Saint_Petersburg_iii.jpg">Alandislands</a>, CC BY-SA 4.0</span>
-        </figcaption>
-      </figure>
-      <figure class="frame frame--pair-a">
-        <a class="frame__link" href="img/lestnica-gorohovaya-2000.webp" data-full><picture><source type="image/avif" srcset="img/lestnica-gorohovaya-720.avif 720w, img/lestnica-gorohovaya-1280.avif 1280w, img/lestnica-gorohovaya-2000.avif 2000w" sizes="(min-width: 900px) 44vw, 100vw"><img src="img/lestnica-gorohovaya-1280.webp" srcset="img/lestnica-gorohovaya-720.webp 720w, img/lestnica-gorohovaya-1280.webp 1280w, img/lestnica-gorohovaya-2000.webp 2000w" sizes="(min-width: 900px) 44vw, 100vw" width="1280" height="1761" alt="Марши лестницы с кованой решёткой, на площадке высокое окно" loading="lazy" decoding="async"></picture></a>
-        <figcaption class="label">
-          <span class="label__no">№ 07</span>
-          <span class="label__name">Парадная</span>
-          <span class="label__place">Гороховая, 64</span>
-          <span class="label__credit">Фото: <a href="https://commons.wikimedia.org/wiki/File:Gorohovaya_Street_64_4A7A3585_Saint_Petersburg_(35769615751).jpg">Ninara</a>, CC BY 2.0</span>
-        </figcaption>
-      </figure>
-      <figure class="frame frame--pair-b">
-        <a class="frame__link" href="img/lestnica-chaikovskogo-2000.webp" data-full><picture><source type="image/avif" srcset="img/lestnica-chaikovskogo-720.avif 720w, img/lestnica-chaikovskogo-1280.avif 1280w, img/lestnica-chaikovskogo-2000.avif 2000w" sizes="(min-width: 900px) 44vw, 100vw"><img src="img/lestnica-chaikovskogo-1280.webp" srcset="img/lestnica-chaikovskogo-720.webp 720w, img/lestnica-chaikovskogo-1280.webp 1280w, img/lestnica-chaikovskogo-2000.webp 2000w" sizes="(min-width: 900px) 44vw, 100vw" width="1280" height="1707" alt="Узкий лестничный пролёт, тень от перил ложится на ступени" loading="lazy" decoding="async"></picture></a>
-        <figcaption class="label">
-          <span class="label__no">№ 08</span>
-          <span class="label__name">Пролёт</span>
-          <span class="label__place">Чайковского, 42</span>
-          <span class="label__credit">Фото: <a href="https://commons.wikimedia.org/wiki/File:SPb_Tchaikovsky,_42_-_staircase_in_door_(2024-09-26).jpg">Kaganer</a>, CC BY-SA 4.0</span>
-        </figcaption>
-      </figure>
-      <figure class="frame frame--right">
-        <a class="frame__link" href="img/lestnica-sadovaya-vverh-2000.webp" data-full><picture><source type="image/avif" srcset="img/lestnica-sadovaya-vverh-720.avif 720w, img/lestnica-sadovaya-vverh-1280.avif 1280w, img/lestnica-sadovaya-vverh-2000.avif 2000w" sizes="(min-width: 900px) 58vw, 100vw"><img src="img/lestnica-sadovaya-vverh-1280.webp" srcset="img/lestnica-sadovaya-vverh-720.webp 720w, img/lestnica-sadovaya-vverh-1280.webp 1280w, img/lestnica-sadovaya-vverh-2000.webp 2000w" sizes="(min-width: 900px) 58vw, 100vw" width="1280" height="1707" alt="Взгляд снизу вверх по спирали лестницы к круглому световому окну" loading="lazy" decoding="async"></picture></a>
-        <figcaption class="label">
-          <span class="label__no">№ 09</span>
-          <span class="label__name">Световой фонарь</span>
-          <span class="label__place">Садовая, 3, взгляд вверх</span>
-          <span class="label__credit">Фото: <a href="https://commons.wikimedia.org/wiki/File:Ordonnance_Haus_internal_staircase,_Sadovaya_3,_Saint_Petersburg_v.jpg">Alandislands</a>, CC BY-SA 4.0</span>
-        </figcaption>
-      </figure>
-      <figure class="frame frame--left">
-        <a class="frame__link" href="img/lestnica-gorohovaya-2-1984.webp" data-full><picture><source type="image/avif" srcset="img/lestnica-gorohovaya-2-720.avif 720w, img/lestnica-gorohovaya-2-1280.avif 1280w, img/lestnica-gorohovaya-2-1984.avif 1984w" sizes="(min-width: 900px) 58vw, 100vw"><img src="img/lestnica-gorohovaya-2-1280.webp" srcset="img/lestnica-gorohovaya-2-720.webp 720w, img/lestnica-gorohovaya-2-1280.webp 1280w, img/lestnica-gorohovaya-2-1984.webp 1984w" sizes="(min-width: 900px) 58vw, 100vw" width="1280" height="1951" alt="Прямой марш лестницы ведёт к окну, пол выложен плиткой" loading="lazy" decoding="async"></picture></a>
-        <figcaption class="label">
-          <span class="label__no">№ 10</span>
-          <span class="label__name">Окно на площадке</span>
-          <span class="label__place">Гороховая, 64</span>
-          <span class="label__credit">Фото: <a href="https://commons.wikimedia.org/wiki/File:Gorokhovaya_street_64_in_Saint-Petersburg,_Russia.jpg">Ninaras</a>, CC BY 4.0</span>
-        </figcaption>
-      </figure>
-    </section>
+
     <section class="series" id="dvory" aria-labelledby="dvory-title">
       <header class="series__head">
         <p class="series__num" aria-hidden="true">III</p>
@@ -162,7 +165,7 @@
         <p class="series__count">5 кадров</p>
       </header>
       <figure class="frame frame--wide">
-        <a class="frame__link" href="img/dvor-rubinshteina-23-2000.webp" data-full><picture><source type="image/avif" srcset="img/dvor-rubinshteina-23-720.avif 720w, img/dvor-rubinshteina-23-1280.avif 1280w, img/dvor-rubinshteina-23-2000.avif 2000w" sizes="(min-width: 1360px) 1240px, calc(100vw - 2 * var(--pad, 20px))"><img src="img/dvor-rubinshteina-23-1280.webp" srcset="img/dvor-rubinshteina-23-720.webp 720w, img/dvor-rubinshteina-23-1280.webp 1280w, img/dvor-rubinshteina-23-2000.webp 2000w" sizes="(min-width: 1360px) 1240px, calc(100vw - 2 * var(--pad, 20px))" width="1280" height="960" alt="Двор-колодец снизу: стены с окнами сходятся к прямоугольнику неба" loading="lazy" decoding="async"></picture></a>
+        <a class="frame__link" href="img/dvor-rubinshteina-23-2000.webp" data-full><picture><source type="image/avif" srcset="img/dvor-rubinshteina-23-720.avif 720w, img/dvor-rubinshteina-23-1280.avif 1280w, img/dvor-rubinshteina-23-2000.avif 2000w" sizes="(min-width: 1360px) 1240px, 94vw"><img src="img/dvor-rubinshteina-23-1280.webp" srcset="img/dvor-rubinshteina-23-720.webp 720w, img/dvor-rubinshteina-23-1280.webp 1280w, img/dvor-rubinshteina-23-2000.webp 2000w" sizes="(min-width: 1360px) 1240px, 94vw" width="1280" height="960" alt="Двор-колодец снизу: стены с окнами сходятся к прямоугольнику неба" loading="lazy" decoding="async"></picture></a>
         <figcaption class="label">
           <span class="label__no">№ 11</span>
           <span class="label__name">Небо</span>
@@ -198,7 +201,7 @@
         </figcaption>
       </figure>
       <figure class="frame frame--wide">
-        <a class="frame__link" href="img/dvor-4-liniya-2000.webp" data-full><picture><source type="image/avif" srcset="img/dvor-4-liniya-720.avif 720w, img/dvor-4-liniya-1280.avif 1280w, img/dvor-4-liniya-2000.avif 2000w" sizes="(min-width: 1360px) 1240px, calc(100vw - 2 * var(--pad, 20px))"><img src="img/dvor-4-liniya-1280.webp" srcset="img/dvor-4-liniya-720.webp 720w, img/dvor-4-liniya-1280.webp 1280w, img/dvor-4-liniya-2000.webp 2000w" sizes="(min-width: 1360px) 1240px, calc(100vw - 2 * var(--pad, 20px))" width="1280" height="848" alt="Стены двора обрамляют облако на тёмном небе" loading="lazy" decoding="async"></picture></a>
+        <a class="frame__link" href="img/dvor-4-liniya-2000.webp" data-full><picture><source type="image/avif" srcset="img/dvor-4-liniya-720.avif 720w, img/dvor-4-liniya-1280.avif 1280w, img/dvor-4-liniya-2000.avif 2000w" sizes="(min-width: 1360px) 1240px, 94vw"><img src="img/dvor-4-liniya-1280.webp" srcset="img/dvor-4-liniya-720.webp 720w, img/dvor-4-liniya-1280.webp 1280w, img/dvor-4-liniya-2000.webp 2000w" sizes="(min-width: 1360px) 1240px, 94vw" width="1280" height="848" alt="Стены двора обрамляют облако на тёмном небе" loading="lazy" decoding="async"></picture></a>
         <figcaption class="label">
           <span class="label__no">№ 15</span>
           <span class="label__name">Облако</span>
@@ -268,12 +271,23 @@
     <p><a href="https://github.com/zaxdevv/marta-berg">Код сайта</a></p>
   </footer>
 
-  <dialog class="viewer" aria-label="Просмотр фотографии">
-    <img class="viewer__img" src="img/tuman-fonar-720.webp" alt="" loading="lazy">
-    <p class="viewer__cap"></p>
-    <button class="viewer__btn viewer__prev" type="button" aria-label="Предыдущий кадр">←</button>
-    <button class="viewer__btn viewer__next" type="button" aria-label="Следующий кадр">→</button>
-    <button class="viewer__btn viewer__close" type="button" aria-label="Закрыть">Закрыть</button>
+  <dialog class="viewer" aria-labelledby="viewer-title">
+    <header class="viewer__head">
+      <h2 id="viewer-title" class="viewer__title"></h2>
+      <button class="viewer__btn viewer__close" type="button" autofocus>Закрыть <span aria-hidden="true">×</span></button>
+    </header>
+    <div class="viewer__stage"><img class="viewer__img" alt="" draggable="false"></div>
+    <footer class="viewer__foot">
+      <div class="viewer__caption" aria-live="polite">
+        <p class="viewer__cap"></p>
+        <p class="viewer__credit"></p>
+      </div>
+      <div class="viewer__controls">
+        <button class="viewer__btn viewer__prev" type="button" aria-label="Предыдущий кадр">←</button>
+        <span class="viewer__count" aria-live="polite"></span>
+        <button class="viewer__btn viewer__next" type="button" aria-label="Следующий кадр">→</button>
+      </div>
+    </footer>
   </dialog>
   <script src="js/viewer.js" defer></script>
 </body>
